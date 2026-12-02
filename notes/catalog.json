@@ -2,6 +2,17 @@
   "version": 1,
   "articles": [
     {
+      "slug": "creative-test-one-variable",
+      "title": "광고 소재 A/B 테스트, 무엇을 하나만 바꿔야 할까?",
+      "description": "광고 두 개를 함께 켠 결과와 A/B 실험은 어떻게 다를까요? 한 변수의 범위, 노출 배분, 클릭률과 구매 지표, 결론을 보류할 조건을 가상 예시로 설명합니다.",
+      "category": "광고 · 실험",
+      "published_at": "2026-12-02",
+      "modified_at": "2026-12-02",
+      "publication_type": "weekly",
+      "week_key": "2026-W49",
+      "url": "https://da1hae.xyz/notes/creative-test-one-variable/"
+    },
+    {
       "slug": "reach-without-recall",
       "title": "조회수는 높은데, 왜 브랜드는 기억에 남지 않을까",
       "description": "조회수와 브랜드 기억은 같은 성과가 아닙니다. 공개 광고 사례와 가상 콘텐츠 비교를 통해 브랜드 회상, 검색, 방문을 구분해 읽는 기준을 살펴봅니다.",
