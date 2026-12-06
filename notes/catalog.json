@@ -10,7 +10,10 @@
       "modified_at": "2026-12-02",
       "publication_type": "weekly",
       "week_key": "2026-W49",
-      "url": "https://da1hae.xyz/notes/creative-test-one-variable/"
+      "url": "https://da1hae.xyz/notes/creative-test-one-variable/",
+      "topic_slug": "ads",
+      "reading_minutes": 8,
+      "question": "광고 A/B 테스트에서 하나만 바꾼다는 뜻은?"
     },
     {
       "slug": "reach-without-recall",
@@ -18,10 +21,13 @@
       "description": "조회수와 브랜드 기억은 같은 성과가 아닙니다. 공개 광고 사례와 가상 콘텐츠 비교를 통해 브랜드 회상, 검색, 방문을 구분해 읽는 기준을 살펴봅니다.",
       "category": "브랜드 · 콘텐츠",
       "published_at": "2026-11-25",
-      "modified_at": "2026-11-25",
+      "modified_at": "2026-12-06",
       "publication_type": "weekly",
       "week_key": "2026-W48",
-      "url": "https://da1hae.xyz/notes/reach-without-recall/"
+      "url": "https://da1hae.xyz/notes/reach-without-recall/",
+      "topic_slug": "content",
+      "reading_minutes": 7,
+      "question": "조회수가 높으면 브랜드도 기억될까요?"
     },
     {
       "slug": "crm-first-flow",
@@ -32,7 +38,10 @@
       "modified_at": "2026-11-25",
       "publication_type": "weekly",
       "week_key": "2026-W47",
-      "url": "https://da1hae.xyz/notes/crm-first-flow/"
+      "url": "https://da1hae.xyz/notes/crm-first-flow/",
+      "topic_slug": "crm",
+      "reading_minutes": 7,
+      "question": "첫 구매 고객에게 언제, 어떤 메시지를 보낼까요?"
     },
     {
       "slug": "brand-language",
@@ -42,7 +51,10 @@
       "published_at": "2026-11-11",
       "modified_at": "2026-11-25",
       "publication_type": "initial_release",
-      "url": "https://da1hae.xyz/notes/brand-language/"
+      "url": "https://da1hae.xyz/notes/brand-language/",
+      "topic_slug": "content",
+      "reading_minutes": 7,
+      "question": "SNS 콘텐츠 기획은 무엇부터 정할까요?"
     },
     {
       "slug": "after-the-click",
@@ -50,9 +62,12 @@
       "description": "광고 전환율이 낮을 때 무엇부터 확인할까요? 측정 기준, 전환 지연, 랜딩과 문의 여정을 점검하고 가상 수치로 문의의 양과 질을 비교합니다.",
       "category": "광고 · 프로모션",
       "published_at": "2026-11-11",
-      "modified_at": "2026-11-25",
+      "modified_at": "2026-12-06",
       "publication_type": "initial_release",
-      "url": "https://da1hae.xyz/notes/after-the-click/"
+      "url": "https://da1hae.xyz/notes/after-the-click/",
+      "topic_slug": "ads",
+      "reading_minutes": 7,
+      "question": "광고 클릭은 늘었는데 문의가 없다면?"
     },
     {
       "slug": "creator-selection",
@@ -62,7 +77,10 @@
       "published_at": "2026-11-11",
       "modified_at": "2026-11-25",
       "publication_type": "initial_release",
-      "url": "https://da1hae.xyz/notes/creator-selection/"
+      "url": "https://da1hae.xyz/notes/creator-selection/",
+      "topic_slug": "creator",
+      "reading_minutes": 8,
+      "question": "인플루언서 섭외 후 무엇을 설계해야 할까요?"
     }
   ]
 }
