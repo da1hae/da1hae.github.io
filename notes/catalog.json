@@ -2,6 +2,20 @@
   "version": 1,
   "articles": [
     {
+      "slug": "creator-review-usefulness",
+      "title": "인플루언서 리뷰 가이드: 구매 전 질문을 촬영 장면으로 바꾸는 법",
+      "description": "인플루언서 리뷰 가이드에 무엇을 담아야 할까요? 수납용품의 가상 예시로 고객 질문을 확인할 사실과 촬영 장면으로 바꾸고, 제품 정보와 실제 사용 경험을 구분하는 방법을 설명합니다.",
+      "category": "크리에이터 · 구매 여정",
+      "published_at": "2026-12-09",
+      "modified_at": "2026-12-09",
+      "publication_type": "weekly",
+      "week_key": "2026-W50",
+      "url": "https://da1hae.xyz/notes/creator-review-usefulness/",
+      "topic_slug": "creator",
+      "reading_minutes": 7,
+      "question": "인플루언서 리뷰 가이드에는 무엇을 담아야 할까요?"
+    },
+    {
       "slug": "creative-test-one-variable",
       "title": "광고 소재 A/B 테스트, 무엇을 하나만 바꿔야 할까?",
       "description": "광고 두 개를 함께 켠 결과와 A/B 실험은 어떻게 다를까요? 한 변수의 범위, 노출 배분, 클릭률과 구매 지표, 결론을 보류할 조건을 가상 예시로 설명합니다.",
