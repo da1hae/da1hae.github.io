@@ -4,24 +4,24 @@
     {
       "slug": "creator-platform-workload",
       "title": "인플루언서 마케팅 플랫폼 비교와 견적 예시",
-      "description": "레뷰 체험단, 피처링 리포트와 캠페인 대행의 차이를 살펴봅니다. 후기 영상을 광고에 쓸 때 편당 추가 요금과 정액 중 무엇이 유리한지 가상 견적과 요청서로 비교해 보세요.",
+      "description": "인플루언서 마케팅 플랫폼을 고를 때 레뷰와 피처링에서 맡는 일을 비교하고, 견적 계산기로 광고용 영상 편수에 따른 총비용을 확인하세요.",
       "category": "크리에이터 · 견적 비교",
       "published_at": "2026-12-16",
-      "modified_at": "2026-12-16",
+      "modified_at": "2026-12-17",
       "publication_type": "weekly",
       "week_key": "2026-W51",
       "url": "https://da1hae.xyz/notes/creator-platform-workload/",
       "topic_slug": "creator",
-      "reading_minutes": 7,
+      "reading_minutes": 8,
       "question": "인플루언서 마케팅 플랫폼은 어떻게 비교하나요?"
     },
     {
       "slug": "creator-review-usefulness",
       "title": "인플루언서 리뷰 가이드 작성법과 촬영 요청 예시",
-      "description": "제품을 어떤 장면으로 보여 달라고 요청해야 할까요? 수납함 리뷰를 예로 들어 필수 촬영 장면, 자유롭게 표현할 부분, 초안 피드백 문구를 정리합니다.",
+      "description": "인플루언서에게 어떤 장면을 요청할까요? 수납함 리뷰 예시로 제품 정보와 자유롭게 표현할 부분을 구분하고 촬영 요청서 양식을 내려받으세요.",
       "category": "크리에이터 · 구매 여정",
       "published_at": "2026-12-09",
-      "modified_at": "2026-12-16",
+      "modified_at": "2026-12-17",
       "publication_type": "weekly",
       "week_key": "2026-W50",
       "url": "https://da1hae.xyz/notes/creator-review-usefulness/",
@@ -60,10 +60,10 @@
     {
       "slug": "crm-first-flow",
       "title": "첫 구매 고객을 위한 CRM 메시지 예시",
-      "description": "첫 구매 후 언제 어떤 메시지를 보낼까요? 원두와 가방의 구매 주기에 맞춰 사용 안내와 재구매 알림을 나누고, 발송을 멈출 조건까지 정합니다.",
+      "description": "첫 구매 후 배송과 사용 시점에 맞춘 CRM 메시지 예시를 소개합니다. 계산기로 30일 재구매율을 구하고 집계에서 제외할 고객을 확인하세요.",
       "category": "CRM · 고객 행동",
       "published_at": "2026-11-18",
-      "modified_at": "2026-12-16",
+      "modified_at": "2026-12-17",
       "publication_type": "weekly",
       "week_key": "2026-W47",
       "url": "https://da1hae.xyz/notes/crm-first-flow/",
@@ -74,10 +74,10 @@
     {
       "slug": "brand-language",
       "title": "SNS 콘텐츠 기획안 작성법과 월간 운영 예시",
-      "description": "SNS에 매달 무엇을 올릴지 고민이라면 고객의 질문부터 모아보세요. 수납용품 브랜드의 월간 주제 네 가지와 바로 쓸 수 있는 콘텐츠 기획안 양식을 제공합니다.",
+      "description": "SNS 콘텐츠 기획안 작성법과 수납용품 브랜드의 월간 운영 예시입니다. 4주 계획표를 내려받아 고객 질문, 촬영 장면, 발행일과 다음 행동을 정리해 보세요.",
       "category": "콘텐츠 운영",
       "published_at": "2026-11-11",
-      "modified_at": "2026-12-16",
+      "modified_at": "2026-12-17",
       "publication_type": "initial_release",
       "url": "https://da1hae.xyz/notes/brand-language/",
       "topic_slug": "content",
@@ -87,10 +87,10 @@
     {
       "slug": "after-the-click",
       "title": "광고 클릭은 늘었는데 문의 전환율이 낮아진 이유",
-      "description": "광고 클릭이 800회에서 1,200회로 늘었는데 문의당 비용은 왜 오를까요? 전환율 계산 예시와 진단표로 광고, 랜딩페이지, 문의 폼의 점검 순서를 정합니다.",
+      "description": "광고 클릭과 문의 수가 늘어도 문의당 비용은 오를 수 있습니다. 전환율과 손익분기 문의당 비용을 계산하고 진단표로 개선할 지점을 찾으세요.",
       "category": "광고 · 프로모션",
       "published_at": "2026-11-11",
-      "modified_at": "2026-12-16",
+      "modified_at": "2026-12-17",
       "publication_type": "initial_release",
       "url": "https://da1hae.xyz/notes/after-the-click/",
       "topic_slug": "ads",
@@ -100,15 +100,15 @@
     {
       "slug": "creator-selection",
       "title": "인플루언서 협업 방법과 일정 관리표 양식",
-      "description": "인플루언서 섭외부터 초안 검수, 발행, 광고 활용까지 누가 무엇을 확인할까요? 일정이 밀린 사례와 내려받아 쓰는 협업 관리표를 함께 담았습니다.",
+      "description": "인플루언서 섭외 DM과 메일에 무엇을 쓸까요? 첫 회신에서 비용을 확인하는 예시와 초안 검수, 발행 일정을 정리하는 협업 관리표를 제공합니다.",
       "category": "인플루언서 협업",
       "published_at": "2026-11-11",
-      "modified_at": "2026-12-16",
+      "modified_at": "2026-12-17",
       "publication_type": "initial_release",
       "url": "https://da1hae.xyz/notes/creator-selection/",
       "topic_slug": "creator",
-      "reading_minutes": 8,
-      "question": "인플루언서 섭외 후 무엇을 설계해야 할까요?"
+      "reading_minutes": 9,
+      "question": "인플루언서 섭외부터 초안 검수와 발행까지 어떻게 진행하나요?"
     }
   ]
 }
