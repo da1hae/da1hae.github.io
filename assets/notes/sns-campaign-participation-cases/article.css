@@ -1,0 +1,9 @@
+article.editorial-body>section[id]{scroll-margin-top:158px}
+.case-plot{margin:32px 0}.case-plot img{display:block;width:100%;height:auto}.case-plot figcaption{margin-top:12px;font-size:14px;line-height:1.75;color:#525b6b}
+.case-list{margin:26px 0;border-top:2px solid #202127}.case-list>div{padding:20px 0;border-bottom:1px solid #d9deec}.case-list strong{color:#183cce}
+.editorial-body .case-list p,.editorial-body .case-example p{margin:8px 0 0;font-size:17px;line-height:1.85}
+.editorial-body .editorial-section h3{margin:34px 0 12px;font-size:21px;line-height:1.5}
+.editorial-body .case-example{margin:26px 0;padding:25px;border-radius:16px;background:#f0f4ff}
+.editorial-body .case-example h3{margin-top:0;color:#1537c6}
+.editorial-body .editorial-section h2,.editorial-body .editorial-section h3,.article-answer>span,.editorial-head .lead,.case-plot figcaption{text-wrap:balance;word-break:keep-all}
+@media(max-width:600px){.editorial-body .case-example{padding:18px}.editorial-body .editorial-section h3{font-size:19px}.case-plot figcaption{font-size:14px}.editorial-body .case-list p,.editorial-body .case-example p{font-size:16px}}
