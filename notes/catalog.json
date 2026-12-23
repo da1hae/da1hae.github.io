@@ -2,6 +2,20 @@
   "version": 1,
   "articles": [
     {
+      "slug": "sns-campaign-participation-cases",
+      "title": "SNS 마케팅 성공 사례 3가지, 고객은 왜 참여했을까?",
+      "description": "당근마켓의 이어찍기, 모구모구의 스티커, 애플의 접사 챌린지를 비교합니다. 작은 브랜드가 댓글과 사진 중 무엇을 요청할지 정하고, 참여 계정과 게시 가능한 사진을 따로 세는 방법을 살펴보세요.",
+      "category": "콘텐츠 · 공개 사례",
+      "published_at": "2026-12-23",
+      "modified_at": "2026-12-23",
+      "publication_type": "weekly",
+      "week_key": "2026-W52",
+      "url": "https://da1hae.xyz/notes/sns-campaign-participation-cases/",
+      "topic_slug": "content",
+      "reading_minutes": 6,
+      "question": "SNS 이벤트에서 고객에게 어떤 참여를 부탁해야 할까요?"
+    },
+    {
       "slug": "creator-platform-workload",
       "title": "인플루언서 마케팅 플랫폼 비교와 견적 예시",
       "description": "인플루언서 마케팅 플랫폼을 고를 때 레뷰와 피처링에서 맡는 일을 비교하고, 견적 계산기로 광고용 영상 편수에 따른 총비용을 확인하세요.",
