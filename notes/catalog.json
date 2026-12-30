@@ -2,6 +2,20 @@
   "version": 1,
   "articles": [
     {
+      "slug": "roas-calculator",
+      "title": "ROAS 계산기, 광고비 25만 원에 매출 100만 원이면 얼마가 남을까?",
+      "description": "광고비와 매출을 입력해 ROAS를 계산해 보세요. 재킷 두 벌을 반품한 가상 사례로 환불 전후의 손익분기 ROAS와 광고비 회수액이 달라지는 이유를 설명합니다.",
+      "category": "광고 · 전환 분석",
+      "published_at": "2026-12-30",
+      "modified_at": "2026-12-30",
+      "publication_type": "weekly",
+      "week_key": "2026-W53",
+      "url": "https://da1hae.xyz/notes/roas-calculator/",
+      "topic_slug": "ads",
+      "reading_minutes": 6,
+      "question": "ROAS는 어떻게 계산하나요?"
+    },
+    {
       "slug": "sns-campaign-participation-cases",
       "title": "SNS 마케팅 성공 사례 3가지, 고객은 왜 참여했을까?",
       "description": "당근마켓의 이어찍기, 모구모구의 스티커, 애플의 접사 챌린지를 비교합니다. 작은 브랜드가 댓글과 사진 중 무엇을 요청할지 정하고, 참여 계정과 게시 가능한 사진을 따로 세는 방법을 살펴보세요.",
